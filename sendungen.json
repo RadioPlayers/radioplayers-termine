@@ -246,6 +246,7 @@
    "id": "bukowski",
    "ti": "Krimi-Hörspiele von Oliver Bukowski",
    "a": "Deutschlandfunk Kultur",
+   "logo": {"src": "fotos/dlf-kultur.svg", "alt": "Deutschlandfunk Kultur", "w": 211, "h": 24},
    "sub": "Krimi-Hörspiel · Wiederholungen im Oktober 2026 · Regie: Alexander Schuhmacher"
   },
   {
@@ -253,6 +254,7 @@
    "ti": "When the music's over",
    "a": "Myra Çakan",
    "sub": "Cyberpunk-Hörspiel in 2 Teilen · SWR 2006 · Regie: Alexander Schuhmacher",
+   "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:6b0997b0c44c7c3e/"},
    "werk": true,
    "pid": "9047"
   },
@@ -260,6 +262,7 @@
    "ti": "Die Russen",
    "a": "Julia Solovieva",
    "sub": "Russinnen und Russen in Deutschland seit Kriegsbeginn · Regie: Alexander Schuhmacher · NDR 2026",
+   "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:6d581d7555df0c29/"},
    "gruppen": [
     {
      "label": "Podcast · NDR Feature Box · 4 Folgen à ca. 24 Min.",
