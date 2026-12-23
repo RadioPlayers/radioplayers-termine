@@ -189,6 +189,7 @@
    "ti": "TYLL",
    "a": "Daniel Kehlmann",
    "sub": "Hörspiel in 2 Teilen · WDR 3 Weihnachten 2026 (Produktion WDR 2018) · Bearbeitung und Regie: Alexander Schuhmacher",
+   "logo": {"src": "fotos/wdr3.svg", "alt": "WDR 3", "w": 77},
    "werk": true,
    "pid": "2471"
   },
@@ -197,6 +198,7 @@
    "a": "Daniel Kehlmann",
    "sub": "Hörspiel in 8 Teilen · WDR 2018 · Bearbeitung und Regie: Alexander Schuhmacher",
    "d": "2026-11-11",
+   "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:f6c2fd2428bcefcf/"},
    "gruppen": [
     {
      "label": "ARD Sounds · Große Geschichten – ARD Literatur-Hörspiele · 8 Teile à ca. 30 Min.",
