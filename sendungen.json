@@ -95,6 +95,7 @@
   },
   {
    "d": "2026-12-19",
+   "t": "18:00",
    "s": "NDR Kultur",
    "p": "Science-Fiction-Hörspiel",
    "ti": "Das Lewskow-Manuskript",
@@ -236,7 +237,7 @@
    "id": "lewskow",
    "ti": "Das Lewskow-Manuskript",
    "a": "Matthias Wittekindt",
-   "sub": "Science-Fiction-Hörspiel · NDR 2005 · Kurd-Laßwitz-Preis 2006 · Regie: Alexander Schuhmacher",
+   "sub": "Science-Fiction-Hörspiel · Musik: Frank Wingold, Bernd „Lömsch“ Lehmann & Tim Frühwirth · NDR 2005 · Kurd-Laßwitz-Preis 2006 · Regie: Alexander Schuhmacher",
    "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:bf1d7dc4f0762132/"},
    "werk": true,
    "pid": "336"
