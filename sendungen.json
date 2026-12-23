@@ -68,6 +68,18 @@
    "pid": "2323"
   },
   {
+   "d": "2026-12-19",
+   "s": "NDR Kultur",
+   "p": "Science-Fiction-Hörspiel",
+   "ti": "Das Lewskow-Manuskript",
+   "a": "Matthias Wittekindt",
+   "w": true,
+   "u": "https://www.ardsounds.de/episode/urn:ard:episode:bf1d7dc4f0762132/",
+   "o": true,
+   "ou": "https://www.ardsounds.de/episode/urn:ard:episode:bf1d7dc4f0762132/",
+   "g": "lewskow"
+  },
+  {
    "d": "2026-12-25",
    "t": "14:00",
    "s": "ORF Ö1",
@@ -193,6 +205,15 @@
    "logo": {"src": "fotos/wdr3.svg", "alt": "WDR 3", "w": 77},
    "werk": true,
    "pid": "2471"
+  },
+  {
+   "id": "lewskow",
+   "ti": "Das Lewskow-Manuskript",
+   "a": "Matthias Wittekindt",
+   "sub": "Science-Fiction-Hörspiel · NDR 2005 · Kurd-Laßwitz-Preis 2006 · Regie: Alexander Schuhmacher",
+   "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:bf1d7dc4f0762132/"},
+   "werk": true,
+   "pid": "336"
   },
   {
    "ti": "TYLL",
