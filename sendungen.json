@@ -2,6 +2,32 @@
  "stand": "2026-12-23",
  "termine": [
   {
+   "d": "2026-01-11",
+   "t": "17:04",
+   "s": "SR 2",
+   "p": "Hörspiel",
+   "ti": "Mickey im Schatten der Taschenlampe",
+   "a": "Natacha de Pontcharra",
+   "w": true,
+   "u": "https://www.ardsounds.de/episode/urn:ard:episode:d86029b757b0332a/",
+   "o": true,
+   "ou": "https://www.ardsounds.de/episode/urn:ard:episode:d86029b757b0332a/",
+   "g": "mickey"
+  },
+  {
+   "d": "2026-04-25",
+   "t": "20:00",
+   "s": "SRF 2 Kultur",
+   "p": "Krimi-Hörspiel",
+   "ti": "Über allem war Licht",
+   "a": "Magda Woitzuck",
+   "w": true,
+   "u": "https://www.ardsounds.de/episode/urn:ard:episode:fb2300c81d17ce65/",
+   "o": true,
+   "ou": "https://www.ardsounds.de/episode/urn:ard:episode:fb2300c81d17ce65/",
+   "g": "licht"
+  },
+  {
    "d": "2026-09-20",
    "t": "18:20",
    "s": "SWR Kultur",
@@ -283,6 +309,7 @@
    "ti": "Die Russen",
    "a": "Julia Solovieva",
    "sub": "Russinnen und Russen in Deutschland seit Kriegsbeginn · Regie: Alexander Schuhmacher · NDR 2026",
+   "d": "2026-09-20",
    "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:6d581d7555df0c29/"},
    "gruppen": [
     {
@@ -309,6 +336,26 @@
    ],
    "werk": true,
    "pid": "9005"
+  },
+  {
+   "id": "licht",
+   "ti": "Über allem war Licht",
+   "a": "Magda Woitzuck",
+   "sub": "Krimi-Hörspiel nach dem gleichnamigen Roman · SWR/SRF 2020/21 · in ARD Sounds seit 13.9.2026 · Bearbeitung und Regie: Alexander Schuhmacher",
+   "d": "2026-09-13",
+   "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:fb2300c81d17ce65/"},
+   "werk": true,
+   "pid": "2600"
+  },
+  {
+   "id": "mickey",
+   "ti": "Mickey im Schatten der Taschenlampe",
+   "a": "Natacha de Pontcharra",
+   "sub": "Hörspiel mit Thomas Lang · Musik: Fred Frith · SR 1999 · in ARD Sounds seit 9.1.2026 · Regie: Alexander Schuhmacher",
+   "d": "2026-01-11",
+   "logo": {"src": "fotos/ard-sounds.jpg", "alt": "In ARD Sounds nachhören", "w": 71, "u": "https://www.ardsounds.de/episode/urn:ard:episode:d86029b757b0332a/"},
+   "werk": true,
+   "pid": "237"
   }
  ]
 }
