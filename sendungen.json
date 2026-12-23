@@ -181,6 +181,7 @@
    "ti": "Die Vermessung der Welt",
    "a": "Daniel Kehlmann",
    "sub": "Hörspiel in 3 Teilen · Ö1 Weihnachten 2026 (Produktion NDR 2007) · Bearbeitung und Regie: Alexander Schuhmacher",
+   "logo": {"src": "fotos/oe1.svg", "alt": "Ö1", "w": 48},
    "werk": true,
    "pid": "414"
   },
