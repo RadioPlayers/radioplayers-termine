@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19",
+ "stand": "2026-12-23",
  "termine": [
   {
    "d": "2026-09-20",
@@ -104,15 +104,28 @@
    "g": "vermessung"
   },
   {
-   "d": "",
-   "zeit": "Weihnachten 2026",
+   "d": "2026-12-25",
+   "t": "14:04",
    "s": "WDR 3",
    "p": "Hörspiel",
-   "ti": "TYLL",
+   "ti": "TYLL (Teil 1 von 2)",
    "a": "Daniel Kehlmann",
    "w": true,
-   "u": "",
-   "pid": "2471"
+   "u": "https://www.phonostar.de/radio/tyll-epos-ueber-den-dreissigjaehrigen-krieg-von-daniel-kehlmann/v/245357/2026-12-25",
+   "o": false,
+   "g": "tyll"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "14:04",
+   "s": "WDR 3",
+   "p": "Hörspiel",
+   "ti": "TYLL (Teil 2 von 2)",
+   "a": "Daniel Kehlmann",
+   "w": true,
+   "u": "https://www.phonostar.de/radio/tyll-epos-ueber-den-dreissigjaehrigen-krieg-von-daniel-kehlmann/v/245358/2026-12-26",
+   "o": false,
+   "g": "tyll"
   },
   {
    "d": "2027-02-07",
@@ -170,6 +183,14 @@
    "sub": "Hörspiel in 3 Teilen · Ö1 Weihnachten 2026 (Produktion NDR 2007) · Bearbeitung und Regie: Alexander Schuhmacher",
    "werk": true,
    "pid": "414"
+  },
+  {
+   "id": "tyll",
+   "ti": "TYLL",
+   "a": "Daniel Kehlmann",
+   "sub": "Hörspiel in 2 Teilen · WDR 3 Weihnachten 2026 (Produktion WDR 2018) · Bearbeitung und Regie: Alexander Schuhmacher",
+   "werk": true,
+   "pid": "2471"
   },
   {
    "ti": "TYLL",
